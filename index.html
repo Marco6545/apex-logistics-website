@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Apex Globe Logistics | Global Smart Tracking</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><i class="fas fa-globe-americas"></i> Apex Globe Logistics</h1>
+                <p>connecting continents · delivering excellence</p>
+            </div>
+            <div class="nav-links">
+                <a class="nav-link active" data-page="home">Home</a>
+                <a class="nav-link" data-page="products">Products</a>
+                <a class="nav-link" data-page="about">About Us</a>
+                <a class="nav-link" data-page="contact">Contact</a>
+                <a class="nav-link" data-page="tracking">Tracking</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- HOME PAGE -->
+        <section id="home-page" class="page-section active-section">
+            <div class="hero-track">
+                <div class="hero-title">Your Global Partner in <span style="color:#e67e22;">Seamless Logistics</span></div>
+                <div class="hero-sub">Enter your unique tracking ID below to get real-time updates on your shipment's journey.</div>
+                <div class="track-card">
+                    <div class="track-input-group">
+                        <label><i class="fas fa-qrcode"></i> TRACKING ID</label>
+                        <input type="text" id="homeTrackingId" placeholder="e.g., AGL-9F3A-2X7P">
+                    </div>
+                    <button class="track-btn" id="homeTrackBtn"><i class="fas fa-location-dot"></i> Track Now</button>
+                </div>
+                <div id="homeTrackResult"></div>
+            </div>
+
+            <h2><i class="fas fa-chalkboard-user"></i> How It Works</h2>
+            <div class="features-grid">
+                <div class="card"><i class="fas fa-clipboard-list"></i><h3>1. Register Your Shipment</h3><p>Create shipment online — receive unique tracking ID instantly.</p></div>
+                <div class="card"><i class="fas fa-people-carry-box"></i><h3>2. We Collect & Process</h3><p>Team collects packages in secured facilities.</p></div>
+                <div class="card"><i class="fas fa-truck-fast"></i><h3>3. In Transit</h3><p>Live updates via satellite & AI worldwide.</p></div>
+                <div class="card"><i class="fas fa-check-double"></i><h3>4. Delivery</h3><p>Safely arrives with proof of delivery.</p></div>
+            </div>
+
+            <h2><i class="fas fa-crown"></i> Why Choose Apex Globe?</h2>
+            <div class="why-grid">
+                <div class="card"><i class="fas fa-chart-line"></i><h3>Real-time Tracking</h3><p>Live updates & precise ETA predictions.</p></div>
+                <div class="card"><i class="fas fa-shield-alt"></i><h3>Secure Delivery</h3><p>Tamper-proof packaging & insurance.</p></div>
+                <div class="card"><i class="fas fa-clock"></i><h3>Timely Service</h3><p>98.7% on-time performance.</p></div>
+                <div class="card"><i class="fas fa-globe-americas"></i><h3>Global Coverage</h3><p>200+ countries worldwide.</p></div>
+                <div class="card"><i class="fas fa-headset"></i><h3>24/7 Support</h3><p>Round‑the‑clock customer service.</p></div>
+                <div class="card"><i class="fas fa-bolt"></i><h3>Fast Processing</h3><p>Streamlined operations.</p></div>
+            </div>
+
+            <h2>What Our Clients Say <i class="fas fa-star" style="color:#f1c40f;"></i></h2>
+            <div class="testimonial-grid" id="homeTestimonials"></div>
+        </section>
+
+        <!-- PRODUCTS PAGE -->
+        <section id="products-page" class="page-section">
+            <h1 style="font-size: 2rem;"><i class="fas fa-cubes"></i> Our Premium Logistics Solutions</h1>
+            <div class="services-grid">
+                <div class="card"><i class="fas fa-plane"></i><h3>Apex AirExpress</h3><p>Priority air freight with real-time tracking.</p></div>
+                <div class="card"><i class="fas fa-ship"></i><h3>OceanMaster Pro</h3><p>FCL & LCL worldwide shipping.</p></div>
+                <div class="card"><i class="fas fa-truck"></i><h3>LandHaul Global</h3><p>Cross-border trucking & last-mile delivery.</p></div>
+                <div class="card"><i class="fas fa-warehouse"></i><h3>Smart Fulfillment Hub</h3><p>Warehousing & inventory management.</p></div>
+                <div class="card"><i class="fas fa-temperature-low"></i><h3>ColdChain Assurance</h3><p>Refrigerated transport for sensitive goods.</p></div>
+                <div class="card"><i class="fas fa-gem"></i><h3>High-Value Cargo</h3><p>Armored & insured delivery.</p></div>
+            </div>
+        </section>
+
+        <!-- ABOUT US PAGE -->
+        <section id="about-page" class="page-section">
+            <div class="hero-track">
+                <h1>About Apex Globe Logistics</h1>
+                <p style="font-size: 1.1rem; margin: 1rem 0;">Founded with a mission to revolutionize global supply chains through transparency, speed, and care.</p>
+                <p>📦 12+ years of excellence | 🌍 180+ countries | 🏆 Award-winning service</p>
+            </div>
+            <div class="why-grid">
+                <div class="card"><i class="fas fa-handshake"></i><h3>Our Mission</h3><p>Deliver trust, not just cargo.</p></div>
+                <div class="card"><i class="fas fa-eye"></i><h3>Our Vision</h3><p>Most transparent logistics network.</p></div>
+                <div class="card"><i class="fas fa-heart"></i><h3>Core Values</h3><p>Integrity, innovation, sustainability.</p></div>
+            </div>
+        </section>
+
+        <!-- CONTACT PAGE -->
+        <section id="contact-page" class="page-section">
+            <div class="contact-form">
+                <h2><i class="fas fa-envelope-open-text"></i> Get in Touch</h2>
+                <form id="contactFormAction">
+                    <div class="form-row">
+                        <div class="form-group"><input type="text" placeholder="Full Name" required id="contactName"></div>
+                        <div class="form-group"><input type="email" placeholder="Email Address" required id="contactEmail"></div>
+                    </div>
+                    <div class="form-group"><textarea rows="4" placeholder="Tell us about your cargo..."></textarea></div>
+                    <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+                    <p id="contactFormFeedback" style="margin-top: 1rem;"></p>
+                </form>
+            </div>
+            <div style="margin: 2rem 0; display: flex; gap: 2rem; flex-wrap: wrap;">
+                <div><i class="fas fa-map-pin"></i> 123 Main Street, Anytown, USA</div>
+                <div><i class="fas fa-phone-alt"></i> +1 (888) 722-8843</div>
+                <div><i class="fas fa-envelope"></i> support@apexglobelogistics.com</div>
+            </div>
+        </section>
+
+        <!-- TRACKING PAGE -->
+        <section id="tracking-page" class="page-section">
+            <div class="hero-track">
+                <h2><i class="fas fa-map-marked-alt"></i> Live Consignment Tracker</h2>
+                <div class="track-card">
+                    <div class="track-input-group">
+                        <label>TRACKING NUMBER</label>
+                        <input type="text" id="fullTrackingId" placeholder="AGL-XXXX-XXXX">
+                    </div>
+                    <button class="track-btn" id="fullTrackBtn"><i class="fas fa-search"></i> Track Shipment</button>
+                </div>
+                <div id="detailedTrackingResult"></div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <div style="margin: 3rem 0 2rem;">
+            <h2 style="text-align: center;"><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+            <p style="text-align: center; color: #5b7f9c; margin-bottom: 1.5rem;">Find answers to common questions about our services</p>
+            <div class="faq-container" id="faqContainer"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4>Apex Globe Logistics</h4><p>Your Global Partner in Seamless Logistics.</p></div>
+                <div><h4>Quick Links</h4><p>Home<br>Products<br>About Us<br>Tracking</p></div>
+                <div><h4>Contact</h4><p>📧 apex@globelogistics.com<br>📞 +1 (888) 722-8843</p></div>
+                <div><h4>Legal</h4><p>© 2026 Apex Globe Logistics.<br>All rights reserved.</p></div>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+</html>
